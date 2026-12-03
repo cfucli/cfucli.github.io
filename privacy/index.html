@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy - cfucli</title><link rel="icon" href="../assets/cfucli-logo.svg" type="image/svg+xml"><link rel="stylesheet" href="../assets/page.css"></head>
+<body><main>
+<p><a href="../">cfucli</a></p>
+<h1>Privacy</h1>
+<p class="muted">Last changed 3 December 2026</p>
+
+<p>cfucli connects two computers so that two people can share one terminal. The shared rendezvous that cfucli uses by default runs on Cloudflare and is operated by the cfucli maintainers. This page lists everything it keeps. It is a short list on purpose.</p>
+
+<h2>What is kept, for people who sign in</h2>
+<ul>
+<li>Your email address, as Google confirms it, and the dates you created the account and last signed in.</li>
+<li>For each computer you sign in on: the name you give it, a random id, a fingerprint (hash) of its sign-in token, and when it was last connected.</li>
+<li>The groups you create or join, who is in them, and which of your computers you have put in each.</li>
+<li>Invite codes, until they expire or are used up.</li>
+<li>Connect requests, for the two minutes they are open.</li>
+</ul>
+<p>Other members of a group you are in see your email address and whether you are online. They do not see which computer, or how many.</p>
+
+<h2>What is never kept</h2>
+<ul>
+<li>Anything typed or shown in a shared terminal, and any file sent through it. Both computers encrypt everything end to end before it leaves them; the rendezvous passes on ciphertext it cannot read.</li>
+<li>Who connected to whom, or any history of sessions.</li>
+<li>IP addresses. Request logging is switched off.</li>
+</ul>
+<p>You can use cfucli without signing in at all, by handing someone a session id and password. Then nothing about you is kept.</p>
+
+<h2>From Google</h2>
+<p>Sign-in asks Google only for your email address (scopes <code>openid email</code>). cfucli does not see your contacts, files, or anything else in your Google account.</p>
+
+<h2>Deleting it</h2>
+<p><code>cfucli logout</code> removes the computer you run it on. <code>cfucli logout --delete-account</code> removes your account, all your computers and your group memberships at once. A group you own passes to its longest-standing member, or is deleted if you were the last one.</p>
+
+<h2>Running your own</h2>
+<p>The rendezvous is open source (<a href="https://github.com/cfucli/cfucli-worker">cfucli-worker</a>). If you run your own and point cfucli at it, none of the above passes through ours.</p>
+
+<h2>Contact</h2>
+<p>ivan.velikanov.dev@gmail.com</p>
+</main></body></html>
