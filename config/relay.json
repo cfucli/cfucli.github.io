@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "status": "not-deployed",
-  "relay_url": null,
+  "status": "live",
+  "relay_url": "https://cfucli-relay.ivan-velikanov-dev.workers.dev",
   "fallback_url": null,
   "message": null,
-  "_comment": "Where cfucli looks for the shared rendezvous. Read the schema in README.md before changing anything here. A client that cannot fetch or cannot parse this file MUST fall back to the defaults compiled into its own binary and carry on working - this file is never a hard dependency. status is 'not-deployed' until the Worker is live; while it says that, clients use their own configured rendezvous and ignore relay_url."
+  "_comment": "Where cfucli looks for the shared rendezvous. Since 0.6.0 every build also carries this address compiled in; this file only matters to move the relay without a release. A client that cannot fetch or parse it uses its compiled-in default. status live = use relay_url."
 }
