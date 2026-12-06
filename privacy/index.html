@@ -10,7 +10,7 @@
 
 <h2>What is kept, for people who sign in</h2>
 <ul>
-<li>Your email address, as Google confirms it, and the dates you created the account and last signed in.</li>
+<li>Your email address, as Google confirms it, the web address of your Google profile picture (kept only so cfucli can show it to you and to the people in your groups), and the dates you created the account and last signed in.</li>
 <li>For each computer you sign in on: the name you give it, a random id, a fingerprint (hash) of its sign-in token, and when it was last connected.</li>
 <li>The groups you create or join, who is in them, and which of your computers you have put in each.</li>
 <li>Invite codes, until they expire or are used up.</li>
@@ -27,7 +27,7 @@
 <p>You can use cfucli without signing in at all, by handing someone a session id and password. Then nothing about you is kept.</p>
 
 <h2>From Google</h2>
-<p>Sign-in asks Google only for your email address (scopes <code>openid email</code>). cfucli does not see your contacts, files, or anything else in your Google account.</p>
+<p>Sign-in asks Google for your email address and your public profile picture (scopes <code>openid email profile</code>). cfucli does not see your contacts, files, or anything else in your Google account.</p>
 
 <h2>Deleting it</h2>
 <p><code>cfucli logout</code> removes the computer you run it on. <code>cfucli logout --delete-account</code> removes your account, all your computers and your group memberships at once. A group you own passes to its longest-standing member, or is deleted if you were the last one.</p>
