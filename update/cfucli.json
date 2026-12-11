@@ -2,10 +2,27 @@
   "format" : 1,
   "app" : "io.github.cfucli:cfucli",
   "channels" : {
-    "stable" : "0.9.0",
+    "stable" : "0.9.1",
     "beta" : "0.7.0-beta.2"
   },
   "releases" : [ {
+    "version" : "0.9.1",
+    "released" : "2026-12-11T22:19:54Z",
+    "exe" : {
+      "windows-x86_64" : {
+        "sha256" : "1a9b3a32b6ecf0d95de9ca132f375c8da8bb91590e2ff9d738cde3c794316fe7",
+        "urls" : [ "https://github.com/cfucli/cfucli/releases/download/v0.9.1/cfucli.exe" ]
+      },
+      "macos-arm64" : {
+        "sha256" : "17ad0cb986b99261b7d903d869d07b5b46740550b59ee119b90e1d5c8f1f4195",
+        "urls" : [ "https://github.com/cfucli/cfucli/releases/download/v0.9.1/cfucli-macos-arm64" ]
+      },
+      "macos-x86_64" : {
+        "sha256" : "df084c7e6299890c883e7d948a4e4013ec620526e3df4ee91175b9ac45681d85",
+        "urls" : [ "https://github.com/cfucli/cfucli/releases/download/v0.9.1/cfucli-macos-x86_64" ]
+      }
+    }
+  }, {
     "version" : "0.9.0",
     "released" : "2026-12-11T15:57:19Z",
     "exe" : {
